@@ -1,0 +1,4 @@
+{"budgets":[10,50,100],"seeds":[0,1,2],"methods":["scratch","frozen","finetune"],
+ "steps":200,"eval_every":20,"batch_size":16,"img_size":224,"weight_decay":1e-4,
+ "lr_head":1e-3,"lr_scratch_grid":[1e-3,1e-4],"lr_backbone_grid":[1e-4,1e-5],
+ "lr_backbone_too_large":1e-2,"val_per_class":200,"test_per_class":1000,"split_seed":123}

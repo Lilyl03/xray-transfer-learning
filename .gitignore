@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/nih/
+single_run.csv
+*.pt
+.DS_Store
+kaggle.json
