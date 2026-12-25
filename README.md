@@ -44,5 +44,5 @@ Budgets, seeds, number of updates and learning-rate choices are in `config/confi
 ## Sources
 - X. Wang et al., ChestX-ray8, CVPR 2017. Data provided by the NIH Clinical Center.
 - torchvision ResNet-18, IMAGENET1K_V1 weights.
-- Based on the course transfer-learning lab. Adapted with assistance from Claude (AI).
+- Based on the course transfer-learning lab. Adapted with assistance from Claude.
  
