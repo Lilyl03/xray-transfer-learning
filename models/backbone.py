@@ -1,4 +1,4 @@
-"""ResNet-18 and the transfer-learning operations. TODOs: write these yourself."""
+"""ResNet-18 and the transfer-learning operations."""
 import torch.nn as nn
 import torchvision
 
@@ -12,9 +12,14 @@ def build_model(method):
 
 def freeze_backbone(model):
     """requires_grad = False for everything except model.fc."""
-    raise NotImplementedError("TODO: freeze_backbone")
+    head_ids = {id(p) for p in model.fc.parameters()}
+    for p in model.parameters():
+        if id(p) not in head_ids:
+            p.requires_grad = False
 
 
 def set_bn_eval(model):
     """Put every BatchNorm module in eval mode and nothing else."""
-    raise NotImplementedError("TODO: set_bn_eval")
+    for module in model.modules():
+        if isinstance(module, nn.modules.batchnorm._BatchNorm):
+            module.eval()

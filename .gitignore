@@ -1,7 +1,21 @@
+# environment and caches
 .venv/
 __pycache__/
+*.pyc
+
+# data and archives
 data/nih/
+*.tar.gz
+*.zip
+
+# temporary runs, model files, secrets
 single_run.csv
 *.pt
-.DS_Store
+*.pth
 kaggle.json
+
+# editor and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
